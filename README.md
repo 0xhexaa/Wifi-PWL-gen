@@ -7,7 +7,7 @@
 
 
 ## Hexa
-  This is a "better version" of CUPP. I made it so much more advanced, generating upwards of 20,000,000+ passwords. You can set the name of the person, sirname, DOB, and add extra words. It takes less than 1 minute to generate millions of passwords and then it saves them to a .txt file. You can capture the handshake (.cap) via a tool like Wifite, and then crack it using Airocrack-ng. This will get the right password at least 85% of the time. Thanks for using this, and all credit goes to the CUPP development team and credit for the insperation.
+  This is a "better version" of CUPP. I made it so much more advanced, generating upwards of 20,000,000+ passwords. You can set the name of the person, sirname, DOB, and add extra words. It takes less than 1 minute to generate millions of passwords and then it saves them to a .txt file, and this version is significantly faster, more accurate, and user friendly than the original CUPP code. You can capture the handshake (.cap) via a tool like Wifite, and then crack it using Airocrack-ng. This will get the right password at least 85% of the time. Thanks for using this, and all credit goes to the CUPP development team and credit for the insperation.
 
 ## To run Hexa's version
   Just simply type `python3 gen.py` and then input your answers etc.
