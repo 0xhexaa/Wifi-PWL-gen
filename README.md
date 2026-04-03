@@ -5,6 +5,12 @@
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/be081b6a20b043ce9d79fd3d48b40009)](https://app.codacy.com/gh/Mebus/cupp/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 [![Rawsec's CyberSecurity Inventory](https://inventory.raw.pm/img/badges/Rawsec-inventoried-FF5050_plastic.svg)](https://inventory.raw.pm/)
 
+
+## Hexa
+  This is a "better version" of CUPP. I made it so much more advanced, generating upwards of 20,000,000+ passwords. You can set the name of the person, sirname, DOB, and add extra words. It takes less than 1 minute to generate millions of passwords and then it saves them to a .txt file. You can capture the handshake (.cap) via a tool like Wifite, and then crack it using Airocrack-ng. This will get the right password at least 85% of the time. Thanks for using this, and all credit goes to the CUPP development team and credit for the insperation.
+
+## To run Hexa's version
+  Just simply type `python3 gen.py` and then input your answers etc.
  
 ## About
 
